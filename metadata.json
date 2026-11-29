@@ -1,0 +1,6 @@
+{
+  "name": "RisetSI — Studio Penelitian Sistem Informasi",
+  "description": "Workbench penelitian mahasiswa Sistem Informasi berbasis AI Agents: tinjauan pustaka ber-DOI terverifikasi, desain metode kuantitatif, simulasi eksperimen Python, asisten Gemini multi-modal, serta audit validitas metodologi.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
